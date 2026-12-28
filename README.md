@@ -129,6 +129,9 @@ npm run preview
 
 ## Deployment
 
+### GitHub Pages
+The repository includes a GitHub Actions workflow that builds and deploys every push to `main`. In the repository's **Settings → Pages**, choose **GitHub Actions** as the build and deployment source. Once the first deployment succeeds, the site is available at [ramyaavijay.github.io/Filesure](https://ramyaavijay.github.io/Filesure/).
+
 ### Vercel (Recommended)
 `vercel.json` is pre-configured (`framework: "vite"`, `buildCommand: "npm run build"`, `outputDirectory: "dist"`, and SPA rewrite rules).
 
