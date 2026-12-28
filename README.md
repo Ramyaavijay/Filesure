@@ -1,6 +1,6 @@
 # FileSure — A Company's Story (Interactive Financial Dashboard)
 
-A responsive, fintech-style web application built for **FileSure** that turns a company's raw annual financial filings JSON into an easy-to-understand visual story — helping business owners, CAs, lawyers, and investors understand performance, milestones, and filing risks in under a minute.
+Repository: [github.com/Ramyaavijay/Filesure](https://github.com/Ramyaavijay/Filesure)`r`n`r`nA responsive, fintech-style web application built for **FileSure** that turns a company's raw annual financial filings JSON into an easy-to-understand visual story — helping business owners, CAs, lawyers, and investors understand performance, milestones, and filing risks in under a minute.
 
 Built around the provided dataset for **Tarangini Packaging Private Limited** (`src/data/filings.json`, 19 raw filings) without modifying source records or inventing missing financial values.
 
@@ -106,7 +106,7 @@ filesure-dashboard/
 **Prerequisites:** Node.js `18+` (includes `npm`)
 
 ```bash
-git clone https://github.com/<your-username>/filesure-dashboard.git
+git clone https://github.com/Ramyaavijay/Filesure.git
 cd filesure-dashboard
 npm install
 npm run dev
